@@ -1,4 +1,4 @@
-# Halo, Saya Kizozo77!
+# Halo, Saya Rizki!
 
 Mahasiswa Teknik Informatika | Web Developer | Bug Hunter
 
